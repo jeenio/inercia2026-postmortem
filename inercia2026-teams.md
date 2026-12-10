@@ -11,7 +11,7 @@
 | [Info](#info) | ps | ? |infodesk shifts, entrances, tickets, money, merch, general info for visitors |
 | [Compo](#compo) | ps | 2 | preparing and running competitions and showcases, partyman admin, slides |
 | [Event](#event) | jeenio | 4 | welcoming guest artists, setting up of events on stage, bar and hall, stage hands, decoration and other activities, camera operation |
-| [Beam](#beam) | jeenio | 3 | operation of lights, video (projector) and audio, managing several video sources |
+| [Beam](#beam-team) | jeenio | 3 | operation of lights, video (projector) and audio, managing several video sources |
 | [Stream](#stream-team) | jeenio | 2 | configuring and handling the stream, lower thirds, chat |
 | [Media] | gr9yfox | 3 | photos and videos, socials before and during the event |
 | [Web] | kevinh | 3 | website building and maintenance |
