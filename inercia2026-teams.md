@@ -8,17 +8,16 @@
 
 | Team | Leader | Nr. members | Functions |
 |-|-|-|-|
-| [Info](#info) | ps | ? |infodesk shifts, entrances, tickets, money, merch, general info for visitors |
-| [Compo](#compo) | ps | 2 | preparing and running competitions and showcases, partyman admin, slides |
-| [Event](#event) | jeenio | 4 | welcoming guest artists, setting up of events on stage, bar and hall, stage hands, decoration and other activities, camera operation |
+| [Info](#info-team) | ps | ? |infodesk shifts, entrances, tickets, money, merch, general info for visitors |
+| [Compo](#compo-team) | ps | 2 | preparing and running competitions and showcases, partyman admin, slides |
+| [Event](#event-team) | jeenio | 4 | welcoming guest artists, setting up of events on stage, bar and hall, stage hands, decoration and other activities, camera operation |
 | [Beam](#beam-team) | jeenio | 3 | operation of lights, video (projector) and audio, managing several video sources |
 | [Stream](#stream-team) | jeenio | 2 | configuring and handling the stream, lower thirds, chat |
-| [Media] | gr9yfox | 3 | photos and videos, socials before and during the event |
-| [Web] | kevinh | 3 | website building and maintenance |
-| [Network] | mirage | 3 | network infrastructure, internet access |
-| [Retrocorner] | mirage | 3 | old machines coordination, information and setting up |
+| [Media](#media-team) | gr9yfox | 3 | photos and videos, socials before and during the event |
+| [Web](#web-team) | kevinh | 3 | website building and maintenance |
+| [Network](#network-team) | mirage | 3 | network infrastructure, internet access |
+| [Retrocorner](#retrocorner-team) | mirage | 3 | old machines coordination, information and setting up |
 
-<a name="info"></a>
 ## Info team
 
 ### Before the event
@@ -44,7 +43,6 @@
 
 - teardown
 
-<a name="compo"></a>
 ## Compo team
 
 ### Before the event
@@ -95,3 +93,59 @@
 
 - plan all connections (audio, video, network) and decide on used hardware
 - 
+
+### Build-up
+
+### During the event
+
+### After the event
+
+## Stream team
+
+### Before the event
+
+### Build-up
+
+### During the event
+
+### After the event
+
+## Media team
+
+### Before the event
+
+### Build-up
+
+### During the event
+
+### After the event
+
+## Web team
+
+### Before the event
+
+### Build-up
+
+### During the event
+
+### After the event
+
+## Network team
+
+### Before the event
+
+### Build-up
+
+### During the event
+
+### After the event
+
+## Retrocorner team
+
+### Before the event
+
+### Build-up
+
+### During the event
+
+### After the event
