@@ -92,60 +92,125 @@
 ### Before the event
 
 - plan all connections (audio, video, network) and decide on used hardware
-- 
+- prepare all software and assets needed (control software, obs, jingles, etc)
+- test everything before going to the party place
+- articulate with event and stream team what should happen when and where
 
 ### Build-up
 
+- set everything up
+- test. test. and then test again
+- did I mention test? [jo]
+
 ### During the event
 
+- run jingles, ambient music and competitions/showcases
+
 ### After the event
+
+- teardown
 
 ## Stream team
 
 ### Before the event
 
+- plan all connections (audio, video, network) and decide on used hardware
+- prepare all software and assets needed (control software, obs, lower thirds, etc)
+- test everything before going to the party place
+- articulate with event and beam team what should happen when and where
+- organize shifts [jo] ideally, the stream should run non-stop during the party (it can stop when we go to sleep) so there should be some rotation to make sure the stream is going
+
 ### Build-up
+
+- set everything up
+- set white balance, gain and focus of cameras
+- train camera people
+- test
 
 ### During the event
 
+- record locally
+- keep an eye in the frame dropouts
+- make it relevant and interesting
+- change lower thirds when needed, giving time to people to read
+- use the cameras to make the sofasceners feel like they're there
+- use the ambient microphones responsibly
+
 ### After the event
+
+- teardown
+- add chapters to the youtube recordings
 
 ## Media team
 
 ### Before the event
 
+- prepare all hardware
+- post on socials in articulation with other teams
+
 ### Build-up
+
+- test lighting conditions
 
 ### During the event
 
+- make photos and videos (be careful with red and green lanyards)
+- use the socials to give *fomo* to people at home
+
 ### After the event
+
+- edit and upload pictures and videos
 
 ## Web team
 
 ### Before the event
 
-### Build-up
+- (re)build the website of the party
 
 ### During the event
 
+- make the "LIVE!" button visible
+
 ### After the event
+
+- take the "LIVE!" button out and make the "Post-party" one visible
 
 ## Network team
 
 ### Before the event
 
+- make sure we have all the hardware and cables needed
+
 ### Build-up
+
+- set up the network
+- stress test it
 
 ### During the event
 
+- put out any fires
+
 ### After the event
+
+- teardown
 
 ## Retrocorner team
 
 ### Before the event
 
+- coordinate with the team and other people which machines will be there
+- write some information about each one, either physically or with a qr code so people can scan it and read online
+
 ### Build-up
+
+- setup the machines
 
 ### During the event
 
+- make sure people use them properly
+- give some context if someone shows some intereset
+- recap stuff :)
+
 ### After the event
+
+- teardown
