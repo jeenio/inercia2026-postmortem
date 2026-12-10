@@ -208,10 +208,13 @@
 ### Before the event
 
 - make sure we have all the hardware and cables needed
+- confirm network requirements of other teams (guest->orga communication, MAC address for static leases, etc)
 
 ### Build-up
 
 - set up the network
+- add specific rules for all devices identified above if needed
+- make sure uplink router has bridge mode for our port
 - stress test it
 
 ### During the event
