@@ -5,14 +5,18 @@
 
 ## Main organizer
 
-[jo] Should have a coordination role and not be leader of any team. During the party, should be able to put out any fire and now be tied to schedule-sensitive duties. Also, should be able to come down and meet any VIP like an important guest artist or someone from the city hall.
+[jo] Should have a coordination role and not be leader of any team. During the party, should be able to put out any fire and now be tied to schedule-sensitive duties. Also, should be able to come down and meet any VIP like an important guest artist or someone from the city hall. Also also, should be able to delegate any of the functions to anyone that seems able to do them.
 
 ### Before the event
 
+- throughout the year, organize and delegate organization of outreach actions and events
 - secure location
 - arrange colaboration with public and private institutions
 - secure the budget
 - [jo] coordinate with the team leaders, preferrably meet with them once per month and every week the last two months before the event (or whenever necessary)
+- delegate and/or choose theme, graphics identity
+- delegate the invitation demo production
+- secure the production distribution of flyers, posters and other media outreach
 - hype the organization team
 
 ### Build-up
@@ -174,6 +178,8 @@
 ### Before the event
 
 - prepare all hardware
+- graphics identity production
+- flyers and poster production
 - post on socials in articulation with other teams
 
 ### Build-up
