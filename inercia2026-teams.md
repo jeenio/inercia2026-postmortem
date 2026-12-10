@@ -8,7 +8,7 @@
 
 | Team | Leader | Nr. members | Functions |
 |-|-|-|-|
-| [Info](#info-team) | ps | ? |infodesk shifts, entrances, tickets, money, merch, general info for visitors |
+| [Info](#info-team) | ps | 8 |infodesk shifts, entrances, tickets, money, merch, general info for visitors |
 | [Compo](#compo-team) | ps | 2 | preparing and running competitions and showcases, partyman admin, slides |
 | [Event](#event-team) | jeenio | 4 | welcoming guest artists, setting up of events on stage, bar and hall, stage hands, decoration and other activities, camera operation |
 | [Beam](#beam-team) | jeenio | 3 | operation of lights, video (projector) and audio, managing several video sources |
