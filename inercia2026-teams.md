@@ -2,6 +2,34 @@
 
 "By request of many families", here it is a summary of each organizing team and their tasks. Each time you see a [jo] tag, that means it's a "jeenio's opinion" of how things *should* be and not how they actually worked out.
 
+
+## Main organizer
+
+[jo] Should have a coordination role and not be leader of any team. During the party, should be able to put out any fire and now be tied to schedule-sensitive duties. Also, should be able to come down and meet any VIP like an important guest artist or someone from the city hall.
+
+### Before the event
+
+- secure location
+- arrange colaboration with public and private institutions
+- secure the budget
+- [jo] coordinate with the team leaders, preferrably meet with them once per month and every week the last two months before the event (or whenever necessary)
+- hype the organization team
+
+### Build-up
+
+- coordinate the build-up
+
+### During the event
+
+- coordinate the teams
+- resolve any problems that might arise
+- meet with VIPs
+
+### After the event
+
+- thank all of guest artists/speakers/institutions
+- inquire organizers about whatever happened during the party, good or bad
+
 ## Teams
 
 [jo] While some tasks can be accumulated, it would be advised to have **one** person exclusively being team leader, and a main organizer who isn't leading any of those teams.
