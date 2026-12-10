@@ -17,3 +17,50 @@
 | Web | kevinh | 3 | website building and maintenance |
 | Network | mirage | 3 | network infrastructure, internet access |
 | Retrocorner | mirage | 3 | old machines coordination, information and setting up |
+
+## Info team
+
+### Before the event
+
+- inventory of merch, lanyards, etc whatever we need during the event
+- order stuff that is missing or that is new to the event
+- plan the shifts
+- meals and accomodations for the orgas
+- 
+
+### Build-up
+
+- carpets, tables, chairs, trash bags, signs
+- infodesk
+
+### During the event
+
+- visitors entrance: receive payments, check membership fees status, general information
+- sell merch
+- 
+
+### After the event
+
+- teardown
+
+## Compo team
+
+### Before the event
+
+- define competitions and showcases rules
+- set up partyman submission
+- configure compo machine: install software, test everything
+
+### During the event
+
+- prepare compo/showcase slides
+- watch every entry and defining play order
+- run compos/showcases
+
+### After the event
+
+- upload to scene.org
+
+## Event team
+
+### Before the event
