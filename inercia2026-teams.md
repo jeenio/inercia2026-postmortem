@@ -64,3 +64,32 @@
 ## Event team
 
 ### Before the event
+
+- decide which events will be there
+- contact guests (seminars, DJs, liveacts, panelists, etc) for availability, tech riders and accomodation/meals requests
+- settle tech needs (DIs, monitors, cables, etc)
+- outsource needed material
+
+### Build-up
+
+- set everything up
+- test connections and audio/video feeds
+- train stage hands
+
+### During the event
+
+- welcome guest artists/panelists/etc
+- cater to their needs
+- arrange with them times to set their rigs and testing, soundchecking, etc
+- set up and down everything on stage
+
+### After the event
+
+- teardown
+
+## Beam team
+
+### Before the event
+
+- plan all connections (audio, video, network) and decide on used hardware
+- 
